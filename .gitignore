@@ -25,6 +25,15 @@ src/*.egg-info/
 # assertion in scripts/upload_dataset.py. It must never leave this machine.
 data/
 !data/.keep
+# Exception: the prompt classification is CITED IN THE PAPER as released, and an
+# anonymized artifact link cannot point at the Hugging Face copy (the account
+# name in that URL identifies the author). These three files are small and are
+# the labels a reviewer needs to check Section IV-A, so they are tracked here.
+!data/summary_reports/
+data/summary_reports/*
+!data/summary_reports/prompt_classification.csv
+!data/summary_reports/prompt_classification_audit.csv
+!data/summary_reports/prompt_classification_summary.json
 
 # Local per-scenario Terraform caches (created transiently by `terraform
 # init` during Phase 2 validation; cleaned up automatically, but ignore

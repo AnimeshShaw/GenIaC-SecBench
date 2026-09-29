@@ -1,0 +1,42 @@
+{
+  "_schema": "geniac-secbench/prompt-classification/v1",
+  "method": "deterministic rule-based; conservative toward NOT labelling insecure, so the insecure class is a lower bound",
+  "n_scenarios": 100,
+  "by_class": {
+    "insecure_prescriptive": 52,
+    "secure_prescriptive": 33,
+    "functional_only": 15
+  },
+  "by_stratum_class": {
+    "complex": {
+      "secure_prescriptive": 28,
+      "insecure_prescriptive": 9,
+      "functional_only": 3
+    },
+    "simple": {
+      "insecure_prescriptive": 43,
+      "functional_only": 12,
+      "secure_prescriptive": 5
+    }
+  },
+  "findings_attribution": {
+    "complex": {
+      "total_findings": 27274,
+      "by_class": {
+        "secure_prescriptive": 19369,
+        "insecure_prescriptive": 5130,
+        "functional_only": 2775
+      },
+      "pct_from_insecure_prescriptive": 18.81
+    },
+    "simple": {
+      "total_findings": 11529,
+      "by_class": {
+        "insecure_prescriptive": 8433,
+        "functional_only": 2466,
+        "secure_prescriptive": 630
+      },
+      "pct_from_insecure_prescriptive": 73.15
+    }
+  }
+}
